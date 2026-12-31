@@ -1,0 +1,14 @@
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\obj\Debug\net9.0\ServiceRequestManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\obj\Debug\net9.0\ServiceRequestManagementSystem.AssemblyInfoInputs.cache
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\obj\Debug\net9.0\ServiceRequestManagementSystem.AssemblyInfo.cs
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\obj\Debug\net9.0\ServiceRequestManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\bin\Debug\net9.0\ServiceRequestManagementSystem.exe
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\bin\Debug\net9.0\ServiceRequestManagementSystem.deps.json
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\bin\Debug\net9.0\ServiceRequestManagementSystem.runtimeconfig.json
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\bin\Debug\net9.0\ServiceRequestManagementSystem.dll
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\bin\Debug\net9.0\ServiceRequestManagementSystem.pdb
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\obj\Debug\net9.0\ServiceRequestManagementSystem.dll
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\obj\Debug\net9.0\refint\ServiceRequestManagementSystem.dll
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\obj\Debug\net9.0\ServiceRequestManagementSystem.pdb
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\obj\Debug\net9.0\ServiceRequestManagementSystem.genruntimeconfig.cache
+C:\Users\dpcav\source\MyProjects\ServiceRequestManagementSystem\ServiceRequestManagementSystem\obj\Debug\net9.0\ref\ServiceRequestManagementSystem.dll
